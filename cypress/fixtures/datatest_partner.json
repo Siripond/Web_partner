@@ -1,0 +1,14 @@
+{
+    "partner": {
+        "name_en": "SDB test",
+        "name_th": "SDB ทดสอบ",
+        "branch": "Test Office",
+        "company_phone": "+6624567890",
+        "facebook": "https://facebook.com/SDBtest",
+        "company_website": "https://SDBtest.com",
+        "contact_first_name": "tester",
+        "contact_last_name": "SDB",
+        "contact_phone": "+66012345678",
+        "job_function": "Manager"
+    }
+}

@@ -1,0 +1,39 @@
+{
+    "username": "siripond.s@softdebut.com",
+    "password": "@Test123456",
+    "event": {
+        "name": "SoftDebut Test Event",
+        "registration": {
+            "startTime": "09:00",
+            "endTime": "23:59"
+        },
+        "eventDate": {
+            "startTime": "08:00",
+            "endTime": "23:59",
+            "endDateStartTime": "08:00",
+            "endDateEndTime": "23:59"
+        },
+        "accessPeriod": {
+            "startTime": "08:00",
+            "endTime": "23:59"
+        },
+        "location": {
+            "name": "Bitec Bangna",
+            "details": "Hall 98",
+            "mapUrl": "https://maps.google.com/?q=Bitec"
+        },
+        "terms": "โปรดแสดง E-Ticket ณ จุดลงทะเบียนเพื่อยืนยันตัวตน กรุณาแต่งกายสุภาพและปฏิบัติตามกฎของสถานที่อย่างเคร่งครัด",
+        "additionalDetails": {
+            "description": "รายละเอียดเพิ่มเติมเกี่ยวกับอีเวนต์ ไฮไลท์สำคัญ และข้อมูลอื่นๆ ที่ผู้เข้าร่วมงานควรทราบ",
+            "image": "Test1.png",
+            "document": "TestFlie01.pdf",
+            "csvFile": "emails.csv"
+        },
+        "emailTemplates": {
+            "header": "ขอบคุณที่สมัครเข้าร่วมงาน SoftDebut Grand Opening กรุณานำ QR Code มาแสดงที่หน้างาน เพื่อลงทะเบียนเข้างาน",
+            "footer": "หากมีข้อสงสัยเพิ่มเติม หรือต้องการความช่วยเหลือ สามารถติดต่อสอบถามได้ที่ 02-123-4567 หรืออีเมล support@softdebut.com",
+            "image": "Test2.png",
+            "joinEventImage": "Test3.png"
+        }
+    }
+}

@@ -1,0 +1,16 @@
+{
+    "partner": {
+        "name_en": "SDB test supplier 01",
+        "name_th": "SDB ทดสอบ supplier 01",
+        "branch": "Head Office",
+        "company_phone": "+6624567890",
+        "facebook": "https://facebook.com/SDBtest",
+        "company_website": "https://SDBtest.com",
+        "contact_first_name": "tester supplier",
+        "contact_last_name": "SDB",
+        "_comment_email": "***ต้องเปลี่ยน Email ทุกครั้ง***",
+        "email": "SDBtest_01@yopmail.com",
+        "contact_phone": "+66012345678",
+        "job_function": "Manager"
+    }
+}

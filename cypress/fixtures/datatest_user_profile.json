@@ -1,0 +1,80 @@
+{
+    "NationalityId": "1176",
+    "PartnerNameTh": "SDB ทดสอบ reseller",
+    "PartnerNameEn": "SDB test reseller",
+    "BranchName": "Head Office",
+    "BranchNameCustom": "",
+    "CompanyTypeId": "2",
+    "BusinessRegNo": "0845532000398",
+    "CompanyPhone": "024567890",
+    "CompanyWebsite": "https://SDBtest.com",
+    "Facebook": "https://facebook.com/SDBtest",
+    "AnnualRevenue": "1-100",
+    "NumberOfEmployees": "1-50",
+    "CompanyYears": "5 Years",
+    "FocusedMarket": [
+        "1664",
+        "1665"
+    ],
+    "CustomerSegment": [
+        "1626",
+        "1627"
+    ],
+    "ProductCategories": [
+        "1649",
+        "1650"
+    ],
+    "Owners": [
+        {
+            "Name": "Owner 1",
+            "Percent": "60"
+        },
+        {
+            "Name": "Owner 2",
+            "Percent": "40"
+        }
+    ],
+    "Address": {
+        "AddressNo": "9/5 ถนนพลับพลาไชย",
+        "VillageNumber": "Village Number 2",
+        "Alley": "พระราม2",
+        "Road": "Silom Rd.",
+        "CountryId": "1170",
+        "ProvinceId": "10",
+        "PostalCodeTh": "10500",
+        "AddressPhone": "024567890",
+        "AddressFax": "024567899"
+    },
+    "Billing": {
+        "SameAsAddress": true,
+        "CustomerCashFlag": true,
+        "CustomerCreditFlag": false,
+        "BillingDay": "End of month",
+        "BillingPersonName": "John Doe",
+        "DateOfPayment": "30 days",
+        "ContactPersonFirstname": "Jane",
+        "ContactPersonLastname": "Doe",
+        "ContactPersonPosition": "Manager",
+        "ContactTel": "0812345678",
+        "ContactPersonEmail": "jane@example.com",
+        "PaymentMethodId": "2",
+        "CountingCreditTypeId": "1"
+    },
+    "Contact": {
+        "Primary": {
+            "Title": "Mr.",
+            "FirstName": "tester",
+            "LastName": "SDB",
+            "Phone": "0812345678",
+            "JobFunction": "Manager"
+        },
+        "Secondary": {
+            "Title": "Ms.",
+            "FirstName": "Admin",
+            "LastName": "Support",
+            "Email": "admin@example.com",
+            "Phone": "0898765432",
+            "JobFunction": "Support"
+        }
+    }
+}
